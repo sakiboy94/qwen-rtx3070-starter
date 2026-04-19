@@ -1,0 +1,5 @@
+fastapi==0.136.0
+uvicorn==0.44.0
+httpx
+huggingface_hub==0.35.3
+python-dotenv==1.1.1
