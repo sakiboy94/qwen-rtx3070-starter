@@ -812,7 +812,7 @@ async def chat(request: ChatRequest) -> ChatResponse:
 Run the wrapper:
 
 ```powershell
-uvicorn app:app --reload --host 127.0.0.1 --port 8000
+uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
 Test it from a second PowerShell window:

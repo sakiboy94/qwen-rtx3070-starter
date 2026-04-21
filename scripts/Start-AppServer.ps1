@@ -22,7 +22,7 @@ else {
     $pythonExe = $pythonCommand.Source
 }
 
-$arguments = @('-m', 'uvicorn', 'app:app', '--host', $BindHost, '--port', $Port)
+$arguments = @('-m', 'uvicorn', 'app.main:app', '--host', $BindHost, '--port', $Port)
 if ($Reload) {
     $arguments += '--reload'
 }
